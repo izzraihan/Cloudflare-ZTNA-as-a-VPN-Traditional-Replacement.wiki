@@ -201,3 +201,30 @@ This section explains the integration process between Cloudflare One and GitHub 
 > <img width="287" height="257" alt="image" src="https://github.com/user-attachments/assets/b98c6fb9-8427-405d-ac64-6d9d11da131f" />
 
 > <img width="407" height="367" alt="image" src="https://github.com/user-attachments/assets/dd385f96-c1e1-47a7-b690-f91af1d3b2e2" />
+
+## D. Published Internal Application through Cloudflared Tunnel & DNS Proxied.
+This section discusses the stages of publishing internal applications using Cloudflared Tunnel and DNS Proxied so they can be securely accessed through the Cloudflare network without exposing any public ports on the server. This configuration aims to hide the server’s real IP address while ensuring all user traffic is routed through an encrypted and verified path in line with Zero Trust principles. 
+
+So, Below are the detailed steps carried out to configure Cloudflared Tunnel and DNS Proxied:
+
+1. Choose Tunnel menu in the network section
+> <img width="781" height="428" alt="image" src="https://github.com/user-attachments/assets/acde36d6-b695-457f-9e77-e3e21dcdce8c" />
+
+2. In the Tunnels menu, select the Cloud Hosting - SG tunnel that was configured in the previous section.
+> <img width="794" height="189" alt="image" src="https://github.com/user-attachments/assets/13e7a995-723c-4a57-8ebe-66b913c29b94" />
+
+3. Select the Add a Published Application Route option.
+> <img width="793" height="308" alt="image" src="https://github.com/user-attachments/assets/d1c614a9-7454-465b-a167-5f3dc1ad8a3c" />
+
+4. In the Hostname & Service section, enter the details for each application that needs to be publicly accessible through the Zero Trust Network Access system. During this process, the system will automatically create a DNS Proxied configuration for the DNS record of each published application.
+> <img width="790" height="352" alt="image" src="https://github.com/user-attachments/assets/58c29303-93a3-4661-b94f-fb82d35e369e" />
+
+> <img width="793" height="348" alt="image" src="https://github.com/user-attachments/assets/c53dc513-a698-40fc-aea4-026cecb9602a" />
+
+> <img width="796" height="357" alt="image" src="https://github.com/user-attachments/assets/0462052c-b9f9-4bca-a182-50ed3017dc60" />
+
+5. DNS Proxied Record Verification
+In the DNS menu, select Records option
+> <img width="708" height="267" alt="image" src="https://github.com/user-attachments/assets/241fd4db-1b15-4965-ba18-480354e4c5d7" />
+
+From the figure, it can be concluded that all three applications were successfully published through the DNS Proxied feature available on Cloudflare.
