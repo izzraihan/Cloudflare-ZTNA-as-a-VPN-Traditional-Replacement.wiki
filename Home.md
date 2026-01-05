@@ -265,3 +265,53 @@ The figure below shows the Rule Group used to grant access to the user binus.ric
 
 > <img width="677" height="373" alt="image" src="https://github.com/user-attachments/assets/6d3eadb4-1e57-4156-b686-f3451efd8db6" />
 
+3. Create Policies, to perform controlling the Rule Group
+Access the Policies menu, then select Add a policy. Next, fill in the required information to create the access policy.
+> <img width="790" height="239" alt="image" src="https://github.com/user-attachments/assets/9bf680e8-8f4d-4b3a-b738-e5b6c532d2b3" />
+
+4. The figure below shows the policies designed to define access rules for the published applications. In this case, the policy will be created to control access to the Finance application via the Authentik IdP. The details that must be filled in are as follows:
+
+| Field             | Value                          |
+|------------------|--------------------------------|
+| Policy name       | Finance – Allow Authentik IdP   |
+| Action            | Allow                          |
+| Session duration  | 12 hours                       |
+| Rule Group        | Authentik IdP (John -Allowed)  |
+
+> <img width="677" height="414" alt="image" src="https://github.com/user-attachments/assets/7ed02c4c-cdde-4167-9dd6-b0d3e3d4743a" />
+
+The figure below shows the policies designed to define access rules for the published applications. In this case, a policy will be created to control access to the ITSM application via the Authentik IdP. The details that must be filled in are as follows:
+
+| Field             | Value                           |
+|------------------|---------------------------------|
+| Policy name       | ITSM – Allow Authentik IdP       |
+| Action            | Allow                           |
+| Session duration  | 12 hours                        |
+| Rule group        | Authentik IdP (Richard -Allowed)|
+
+> <img width="678" height="413" alt="image" src="https://github.com/user-attachments/assets/914591f1-cf3c-41d7-a0c0-f82c46ad9dfe" />
+
+The figure below shows the policies designed to define access rules for the published applications. In this case, a policy will be created to control access to the ERP application via the Authentik IdP. The details that must be filled in are as follows:
+
+| Field             | Value                        |
+|------------------|------------------------------|
+| Policy name       | ERP – Allow Authentik IdP    |
+| Action            | Allow                        |
+| Session duration  | 12 hours                     |
+| Rule group        | Authentik IdP (Izaz -Allowed)|
+
+> <img width="735" height="480" alt="image" src="https://github.com/user-attachments/assets/f0db0a55-176d-4144-8ab7-e5dc7b26cb51" />
+
+The figure below shows the policies designed to define access rules for the published applications. In this case, a policy will be created to control application access via the GitHub IdP. The details that must be filled in are as follows:
+
+| Field             | Value                        |
+|------------------|------------------------------|
+| Policy name       | ERP – Allow Authentik IdP    |
+| Action            | Allow                        |
+| Session duration  | 12 hours                     |
+| Rule group        | Authentik IdP (Izaz -Allowed)|
+
+> <img width="734" height="456" alt="image" src="https://github.com/user-attachments/assets/444f28b5-94d0-4c2d-b555-7bb7767b4922" />
+
+
+
