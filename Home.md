@@ -235,7 +235,7 @@ This section explains the process of creating access policies in Cloudflare One,
 Next, user access to applications is classified based on Zero Trust principles. As a note, users whose email addresses are not explicitly granted authorization will not be able to access other applications. For more details, refer to the table below.
 
 | Application    | Domain Name            | Login Method   | Allowed Email               |
-|---------------:|------------------------|----------------|-----------------------------|
+|----------------|------------------------|----------------|-----------------------------|
 | ERP Next       | erp.wherchive.my.id     | Authentik IdP  | binus.izaz@wherchive.my.id  |
 | ERP Next       | erp.wherchive.my.id     | GitHub IdP     | izzraihan19@gmail.com       |
 | GLPI           | itsm.wherchive.my.id    | Authentik IdP  | binus.richard@wherchive.my.id |
