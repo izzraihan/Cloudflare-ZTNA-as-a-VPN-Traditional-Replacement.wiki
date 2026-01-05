@@ -228,3 +228,17 @@ In the DNS menu, select Records option
 > <img width="708" height="267" alt="image" src="https://github.com/user-attachments/assets/241fd4db-1b15-4965-ba18-480354e4c5d7" />
 
 From the figure, it can be concluded that all three applications were successfully published through the DNS Proxied feature available on Cloudflare.
+
+## E. Creating Cloudflare Access Policy
+This section explains the process of creating access policies in Cloudflare One, which serve as the primary control layer in a Zero Trust system. Through these policies, every request to access internal applications is verified based on user identity, group membership, and other security attributes, ensuring that only legitimate and authorized users can access specific resources.
+
+Next, user access to applications is classified based on Zero Trust principles. As a note, users whose email addresses are not explicitly granted authorization will not be able to access other applications. For more details, refer to the table below.
+
+| Application    | Domain Name            | Login Method   | Allowed Email               |
+|---------------:|------------------------|----------------|-----------------------------|
+| ERP Next       | erp.wherchive.my.id     | Authentik IdP  | binus.izaz@wherchive.my.id  |
+| ERP Next       | erp.wherchive.my.id     | GitHub IdP     | izzraihan19@gmail.com       |
+| GLPI           | itsm.wherchive.my.id    | Authentik IdP  | binus.richard@wherchive.my.id |
+| GLPI           | itsm.wherchive.my.id    | GitHub IdP     | izzraihan19@gmail.com       |
+| Actual Budget  | budget.wherchive.my.id  | Authentik IdP  | binus.john@wherchive.my.id  |
+| Actual Budget  | budget.wherchive.my.id  | GitHub IdP     | izzraihan19@gmail.com       |
