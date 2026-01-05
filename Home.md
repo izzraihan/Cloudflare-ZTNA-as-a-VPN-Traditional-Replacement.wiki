@@ -163,4 +163,41 @@ Access the dashboard using the URL https://dash.cloudflare.com, then log in usin
 
 > <img width="430" height="469" alt="image" src="https://github.com/user-attachments/assets/3dd3afd2-3666-4739-b81e-83b5901a8ed5" />
 
- 
+## C. Integration Cloudflare Zero Trust with GitHub OAuth
+This section explains the integration process between Cloudflare One and GitHub as a backup Identity Provider (IdP) when the primary IdP is experiencing an outage. This integration allows users with verified GitHub accounts to log in to internal applications through the Open Authorization (OAuth 2.0) mechanism, ensuring authentication is secure, standardized, and directly linked to Cloudflare access policies. Below are the detailed steps performed to integrate the Cloudflare One platform with GitHub using an OAuth-based protocol:
+
+1. In the Configuration GitHub Section, firstly you must access the GitHub platform.
+> <img width="764" height="431" alt="image" src="https://github.com/user-attachments/assets/d7791e53-6972-4137-bb78-bd0435c79f08" />
+
+2. Choose the Organizations menu
+> <img width="754" height="392" alt="image" src="https://github.com/user-attachments/assets/4d61ec61-c735-4f71-b424-e8c823d8acf2" />
+
+> <img width="655" height="286" alt="image" src="https://github.com/user-attachments/assets/644f8721-cc10-4b1f-9d33-5e53399cdebd" />
+
+> <img width="647" height="162" alt="image" src="https://github.com/user-attachments/assets/5bfaac3b-fce8-4d71-b286-bd8623cd17bf" />
+
+3. Choose the OAuth Apps, then select New OAuth Apps.
+> <img width="645" height="226" alt="image" src="https://github.com/user-attachments/assets/7e8dee12-78ab-4879-9bd9-2bd23b396a94" />
+
+4. Fill in the Homepage URL and Authorization Callback URL according to the values provided in Cloudflare.
+> <img width="412" height="351" alt="image" src="https://github.com/user-attachments/assets/dbf6d3d6-05e5-485e-9d89-b3425bcf1d4d" />
+
+> <img width="608" height="211" alt="image" src="https://github.com/user-attachments/assets/9185f5bb-0471-4c38-9586-714345f1c391" />
+
+5. Next, we must open the Cloudflare platform to perform connecting OAuth Apps with Cloudflare Zero Trust. In settings menu, select Authentication option.
+> <img width="762" height="412" alt="image" src="https://github.com/user-attachments/assets/4432e108-a938-4bf9-8eab-fcfc9d8656fe" />
+
+6. Select Add New option.
+> <img width="520" height="376" alt="image" src="https://github.com/user-attachments/assets/6ec01d3b-3940-429f-8267-ec88a7ffa93c" />
+
+7. Fill in the fields according to the Provider data that has been configured on the GitHub IdP platform.
+> <img width="760" height="408" alt="image" src="https://github.com/user-attachments/assets/eb2bd2d8-457d-4e24-b149-b978b8efe65b" />
+
+8. Select Test option.
+> <img width="547" height="395" alt="image" src="https://github.com/user-attachments/assets/022d3847-d6f2-4bd2-b805-88386f01ebd6" />
+
+> <img width="297" height="460" alt="image" src="https://github.com/user-attachments/assets/22bf69cf-4b88-4fe2-aa7f-d1f515c41083" />
+
+> <img width="287" height="257" alt="image" src="https://github.com/user-attachments/assets/b98c6fb9-8427-405d-ac64-6d9d11da131f" />
+
+> <img width="407" height="367" alt="image" src="https://github.com/user-attachments/assets/dd385f96-c1e1-47a7-b690-f91af1d3b2e2" />
