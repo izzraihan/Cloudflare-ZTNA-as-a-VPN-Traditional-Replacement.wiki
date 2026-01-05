@@ -1,6 +1,6 @@
 # Welcome to the Cloudflare-ZTNA-as-a-VPN-Traditional-Replacement wiki!
 
-> This section describes the system configuration stages carried out during the implementation of the Zero Trust Network Access (ZTNA) architecture using Cloudflare One and the Authentik & GitHub Identity Provider (IdP). The configuration process was conducted incrementally, starting from user identity provisioning and component integration to the establishment of identity-based access control policies. Detailed explanations of each configuration stage are presented in the subsequent sections.
+This section describes the system configuration stages carried out during the implementation of the Zero Trust Network Access (ZTNA) architecture using Cloudflare One and the Authentik & GitHub Identity Provider (IdP). The configuration process was conducted incrementally, starting from user identity provisioning and component integration to the establishment of identity-based access control policies. Detailed explanations of each configuration stage are presented in the subsequent sections.
 
 ## A. Installing Cloudflared Tunnel & Authentik Configuration
 The first stage in building the Zero Trust Network Access (ZTNA) system is the installation and configuration of Authentik as the primary Identity Provider (IdP). Authentik functions as the central authentication and authorization service, providing Single Sign-On (SSO) capabilities and integration with other platforms such as Cloudflare Access and internal applications, including Frappe ERP, GLPI, and Actual Budget.
