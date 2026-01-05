@@ -242,3 +242,26 @@ Next, user access to applications is classified based on Zero Trust principles. 
 | GLPI           | itsm.wherchive.my.id    | GitHub IdP     | izzraihan19@gmail.com       |
 | Actual Budget  | budget.wherchive.my.id  | Authentik IdP  | binus.john@wherchive.my.id  |
 | Actual Budget  | budget.wherchive.my.id  | GitHub IdP     | izzraihan19@gmail.com       |
+
+Below are the steps required to configure an Access Policy in Cloudflare: 
+
+1. In Access menu, select Rule Groups, then Add Group.
+> <img width="737" height="258" alt="image" src="https://github.com/user-attachments/assets/1b16ac4d-0e05-4d76-b5dd-1f1a18a58bb5" />
+
+2. Fill in the required information to create a Rule Group.
+The figure below shows the Rule Group for the user izzraihan19@gmail.com, which is used to authenticate via GitHub using the OAuth 2.0 protocol. The details that must be filled in are as follows:
+
+> <img width="680" height="406" alt="image" src="https://github.com/user-attachments/assets/d55ce40e-f134-424d-885b-c875844a7694" />
+
+Then, the figure below shows the Rule Group used to grant access to the user binus.izaz@wherchive.my.id, who authenticates via Authentik using the OAuth 2.0 protocol. The details that must be filled in are as follows:
+
+> <img width="684" height="381" alt="image" src="https://github.com/user-attachments/assets/75de45f9-538b-43c2-8cc7-946b5275c682" />
+
+The figure below shows the Rule Group used to grant access to the user binus.john@wherchive.my.id, who authenticates via Authentik using the OAuth 2.0 protocol. The details that must be filled in are as follows:
+
+> <img width="675" height="373" alt="image" src="https://github.com/user-attachments/assets/90dc5258-8cb7-40c5-878b-cb91691843bf" />
+
+The figure below shows the Rule Group used to grant access to the user binus.richard@wherchive.my.id, who authenticates via Authentik using the OAuth 2.0 protocol. The details that must be filled in are as follows:
+
+> <img width="677" height="373" alt="image" src="https://github.com/user-attachments/assets/6d3eadb4-1e57-4156-b686-f3451efd8db6" />
+
