@@ -2,7 +2,7 @@
 
 > This section describes the system configuration stages carried out during the implementation of the Zero Trust Network Access (ZTNA) architecture using Cloudflare One and the Authentik & GitHub Identity Provider (IdP). The configuration process was conducted incrementally, starting from user identity provisioning and component integration to the establishment of identity-based access control policies. Detailed explanations of each configuration stage are presented in the subsequent sections.
 
-## 1. Installing Cloudflared Tunnel & Authentik Configuration
+## A. Installing Cloudflared Tunnel & Authentik Configuration
 The first stage in building the Zero Trust Network Access (ZTNA) system is the installation and configuration of Authentik as the primary Identity Provider (IdP). Authentik functions as the central authentication and authorization service, providing Single Sign-On (SSO) capabilities and integration with other platforms such as Cloudflare Access and internal applications, including Frappe ERP, GLPI, and Actual Budget.
 The entire installation process was carried out in an Ubuntu Server 24.04 LTS (64-bit) environment using Docker version 28.4.0 to ensure service isolation, consistency, and ease of deployment. The following steps outline the procedure for installing Authentik using Docker containers.
 1. Accessing CLI on a Ubuntu Server 24.04 LTS
@@ -100,10 +100,67 @@ Then connect both cloudflared tunnels to the internal docker network on the auth
 
 > <img width="811" height="457" alt="image" src="https://github.com/user-attachments/assets/883f90ee-35fa-4ae9-bacb-9e25cf60b6ab" />
                                                                                                                                  
-## 2. Integrasi Cloudflare Zero Trust dengan Authentik
+## B. Integration Cloudflare Zero Trust with Authentik
 
 This section explains the integration process between Cloudflare Zero Trust and Authentik as a primary step in building an identity-based authentication system within the Zero Trust Network Access (ZTNA) architecture. The purpose of this integration is to ensure that every user accessing internal applications through Cloudflare must first pass identity verification via Authentik, so that all access is centrally controlled based on credentials, context, and predefined security policies.
 
 Below are the detailed steps carried out to integrate the Cloudflare One platform with Authentik using an OAuth-based protocol.
 
-### Configuration at Authentik
+1. Accessing Authentik Dashboard
+Access the Authentik dashboard and use the akadmin user account to perform the configuration.
+> <img width="807" height="455" alt="image" src="https://github.com/user-attachments/assets/feae7beb-95b9-4409-bf1b-1f0a801c0d76" />
+
+2. In Application Menu, choose provider option
+> <img width="597" height="275" alt="image" src="https://github.com/user-attachments/assets/6023a75f-71ad-434c-8778-102f1222c339" />
+
+3. Choose OAuth2/OpenID Provider protocol
+> <img width="480" height="355" alt="image" src="https://github.com/user-attachments/assets/a4af2fb9-0d09-4f77-a616-389089ea222f" />
+
+4. Fill in the required information for the Provider according to the needed details.
+> <img width="568" height="437" alt="image" src="https://github.com/user-attachments/assets/259ab66c-b7e0-4a11-a6b4-e4d07233db22" />
+
+> <img width="554" height="405" alt="image" src="https://github.com/user-attachments/assets/9d1c752d-ac5f-4964-9a31-429475f0c01e" />
+
+> <img width="516" height="378" alt="image" src="https://github.com/user-attachments/assets/6c993a62-df7a-4e4b-9b3f-5f8837d4e806" />
+
+5. In Application Menu, Choose Create Option
+> <img width="702" height="199" alt="image" src="https://github.com/user-attachments/assets/fc58e49f-1f28-4be5-8e53-d678b832e162" />
+
+6. Fill in the required information for the Application according to the needed details.
+> <img width="515" height="405" alt="image" src="https://github.com/user-attachments/assets/09d0e3e2-76fe-4aea-904f-0fbede95c49f" />
+
+7. For the next step is perform to configuration in the Cloudflare Platform. So, first one you must access to Cloudflare dashboard.
+Access the dashboard using the URL https://dash.cloudflare.com, then log in using the account that has been registered.
+> <img width="809" height="326" alt="image" src="https://github.com/user-attachments/assets/2f3ca5d3-fa79-4634-8aad-f58d693c0599" />
+
+8. Select the domain that will be used for the Cloudflare Zero Trust platform.
+> <img width="812" height="321" alt="image" src="https://github.com/user-attachments/assets/03253095-9722-4a7e-94ed-783a3247f010" />
+
+9. Choose Access Menu
+> <img width="804" height="433" alt="image" src="https://github.com/user-attachments/assets/84efb902-0cb5-4c35-9687-72169add5a2a" />
+
+10. Launch Zero Trust platform on the Cloudflare dashboard
+> <img width="804" height="434" alt="image" src="https://github.com/user-attachments/assets/26c62bc8-6151-4c3e-8a42-5892a9f0bda6" />
+
+11. Choose Account that your use in the Cloudflare Zero Trust Platform
+> <img width="496" height="271" alt="image" src="https://github.com/user-attachments/assets/e92b07ca-01e4-4fa2-876a-d83cf664475f" />
+
+12. Choose Settings menu and Authentication option
+> <img width="701" height="436" alt="image" src="https://github.com/user-attachments/assets/956e0082-2792-426b-acbb-fe6151c13abb" />
+
+13. Choose New option
+> <img width="573" height="406" alt="image" src="https://github.com/user-attachments/assets/1aae9063-7455-486f-bd87-12584c041383" />
+
+14. Fill in the fields using the Provider data according to the Authentik IdP platform.
+> <img width="811" height="436" alt="image" src="https://github.com/user-attachments/assets/45f9709b-2280-45c2-941b-90775d949f53" />
+
+15. Select the Test option to validate authentication and authorization with the Authentik IdP platform.
+> <img width="565" height="412" alt="image" src="https://github.com/user-attachments/assets/96e263a8-b464-48e0-941f-f47c864ff6d5" />
+
+> <img width="810" height="421" alt="image" src="https://github.com/user-attachments/assets/adb9749e-c565-4171-85cf-8d9634def30e" />
+
+> <img width="810" height="429" alt="image" src="https://github.com/user-attachments/assets/37fda769-2de5-4028-94fd-029530c5b0c3" />
+
+> <img width="430" height="469" alt="image" src="https://github.com/user-attachments/assets/3dd3afd2-3666-4739-b81e-83b5901a8ed5" />
+
+ 
