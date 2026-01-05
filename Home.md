@@ -306,12 +306,88 @@ The figure below shows the policies designed to define access rules for the publ
 
 | Field             | Value                        |
 |------------------|------------------------------|
-| Policy name       | ERP – Allow Authentik IdP    |
+| Policy name       | Allow GitHub IdP             |
 | Action            | Allow                        |
-| Session duration  | 12 hours                     |
-| Rule group        | Authentik IdP (Izaz -Allowed)|
+| Session duration  | 24 hours                     |
+| Rule group        | GitHub IdP                   |
 
 > <img width="734" height="456" alt="image" src="https://github.com/user-attachments/assets/444f28b5-94d0-4c2d-b555-7bb7767b4922" />
+
+4. Next, create Access Rules for the applications that have already been published.
+In the Applications menu, select Add an application. This is done to apply the access policies that were created earlier to the domain name of the company’s internal application.
+
+> <img width="783" height="233" alt="image" src="https://github.com/user-attachments/assets/036ea7e4-68d8-4a20-b77f-c4f4f46782e7" />
+
+The figure below shows the configuration used to define the designed access policy for the itsm.wherchive.my.id application. The details that must be filled in are as follows:
+
+| Field            | Value              |
+|-----------------|--------------------|
+| Application name | ITSM Application   |
+| Session Duration | 12 hours           |
+| Input method     | Default            |
+| Subdomain        | itsm               |
+| Domain           | wherchive.my.id    |
+
+> <img width="748" height="388" alt="image" src="https://github.com/user-attachments/assets/05d52718-c53c-4030-89d7-86e1fd86a1af" />
+
+Select Select existing policies, then use the policies that were created in the previous section. For the ITSM Application, two policies will be applied, namely:
+-ITSM – Allow Authentik IdP 
+-Allow GitHub IdP
+
+> <img width="676" height="382" alt="image" src="https://github.com/user-attachments/assets/f4e25db4-bd9b-478c-be49-4151e2951843" />
+
+Next, in the figure below, select the login method used to authenticate through the Identity Provider. The ITSM Application uses OpenID Connect – Authentik and the GitHub Hyperlink. Then select Save to store the latest configuration.
+
+> <img width="506" height="302" alt="image" src="https://github.com/user-attachments/assets/bdd14740-7720-4f9e-ab04-b8679dd69849" />
+
+The figure below shows the configuration used to define the designed access policy for the budget.wherchive.my.id application. The details that must be filled in are as follows:
+
+| Field            | Value               |
+|-----------------|---------------------|
+| Application name | Finance Application |
+| Session Duration | 12 hours            |
+| Input method     | Default             |
+| Subdomain        | budget              |
+| Domain           | wherchive.my.id     |
+
+> <img width="745" height="391" alt="image" src="https://github.com/user-attachments/assets/b0cd169e-a649-4419-8bc4-c0c7a328d089" />
+
+Select Select existing policies, then use the policies that were created in the previous section. For the Finance Application, two policies will be applied, namely:
+
+- Allow GitHub IdP
+- Finance – Allow Authentik IdP
+
+> <img width="674" height="380" alt="image" src="https://github.com/user-attachments/assets/8d8be6a1-9979-4360-aac1-fff076094626" />
+
+Next, in the figure below, select the login method used to authenticate through the Identity Provider. The Finance Application uses OpenID Connect – Authentik and the GitHub Hyperlink. Then select Save to store the latest configuration.
+
+> <img width="493" height="289" alt="image" src="https://github.com/user-attachments/assets/1e85c8ce-7e89-4481-9d28-b0ba9611d9f6" />
+
+The figure below shows the configuration used to define the designed access policy for the erp.wherchive.my.id application. The details that must be filled in are as follows:
+
+| Field            | Value            |
+|-----------------|------------------|
+| Application name | ERP Application  |
+| Session Duration | 12 hours         |
+| Input method     | Default          |
+| Subdomain        | erp              |
+| Domain           | wherchive.my.id  |
+
+> <img width="742" height="391" alt="image" src="https://github.com/user-attachments/assets/f0cace90-7758-4c46-889f-ff25a0601b5e" />
+
+Select Select existing policies, then use the policies that were created in the previous section. For the ERP Application, two policies will be applied, namely:
+
+- Allow GitHub IdP
+- ERP – Allow Authentik IdP
+
+> <img width="677" height="382" alt="image" src="https://github.com/user-attachments/assets/9546242c-6aa4-41de-92a0-5c072fe0436a" />
+
+Next, in Figure below, shows select the login method used to authenticate through the Identity Provider. The ERP Application uses OpenID Connect – Authentik and the GitHub Hyperlink. Then select Save to store the latest configuration.
+
+> <img width="496" height="277" alt="image" src="https://github.com/user-attachments/assets/d62a57a6-cdc9-4721-bdf9-2089e2376613" />
+
+
+
 
 
 
