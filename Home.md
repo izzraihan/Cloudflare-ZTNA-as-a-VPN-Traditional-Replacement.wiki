@@ -386,8 +386,27 @@ Next, in Figure below, shows select the login method used to authenticate throug
 
 > <img width="496" height="277" alt="image" src="https://github.com/user-attachments/assets/d62a57a6-cdc9-4721-bdf9-2089e2376613" />
 
+## F. Enable Security Feature
+This section outlines the steps to enable the security features available in Cloudflare, including protection against cyberattacks such as DDoS, bots, and web-based application exploits. Enabling these features aims to strengthen the system’s defense layers, ensure connection stability, and maintain service availability against various external network threats.
 
+> <img width="536" height="408" alt="image" src="https://github.com/user-attachments/assets/f147e1e8-808a-4ba3-9087-8277832e6730" />
 
+## G. Enable Full Strict Encryption Mode
+This section explains the process of enabling Full (Strict) Encryption Mode in Cloudflare, which ensures that all communication between users, the Cloudflare network, and internal servers uses a valid SSL/TLS certificate. This configuration aims to maintain the confidentiality and integrity of data during transmission, preventing it from being intercepted or modified by third parties.
 
+> <img width="626" height="314" alt="image" src="https://github.com/user-attachments/assets/ecfc5269-0aaf-44e4-8c91-078ed1b6f23f" />
 
+## H. Enable Always Use HTTPS and SSL/TLS Minimum Version
+This section discusses configuring the minimum SSL/TLS version used by the system to ensure that only modern and secure protocols are permitted for data communication. By restricting connections to TLS 1.3, this configuration helps prevent exposure to legacy cryptographic attacks and ensures compliance with current security standards.
 
+It also explains the steps to enable the Always Use HTTPS feature in Cloudflare, which automatically redirects all HTTP requests to HTTPS. This feature is implemented to ensure every user connection is established over an encrypted channel and to reduce the risk of data theft or malicious content injection through insecure connections.
+
+> <img width="623" height="519" alt="image" src="https://github.com/user-attachments/assets/d2a9559b-2361-492d-914a-6c8471fb73a1" />
+
+> <img width="622" height="146" alt="image" src="https://github.com/user-attachments/assets/21a14a9d-b580-4219-bb14-c27d956f1eb7" />
+
+> <img width="624" height="111" alt="image" src="https://github.com/user-attachments/assets/aba7f03c-249e-4823-8f9f-04a4d9485348" />
+
+> <img width="624" height="170" alt="image" src="https://github.com/user-attachments/assets/5a9764de-a5d9-4cb5-a0ae-968f575425a6" />
+
+> <img width="621" height="512" alt="image" src="https://github.com/user-attachments/assets/3a38c519-2816-4a10-9429-be6b81b3162b" />
