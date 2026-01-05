@@ -100,3 +100,10 @@ Then connect both cloudflared tunnels to the internal docker network on the auth
 
 > <img width="811" height="457" alt="image" src="https://github.com/user-attachments/assets/883f90ee-35fa-4ae9-bacb-9e25cf60b6ab" />
                                                                                                                                  
+## 2. Integrasi Cloudflare Zero Trust dengan Authentik
+
+This section explains the integration process between Cloudflare Zero Trust and Authentik as a primary step in building an identity-based authentication system within the Zero Trust Network Access (ZTNA) architecture. The purpose of this integration is to ensure that every user accessing internal applications through Cloudflare must first pass identity verification via Authentik, so that all access is centrally controlled based on credentials, context, and predefined security policies.
+
+Below are the detailed steps carried out to integrate the Cloudflare One platform with Authentik using an OAuth-based protocol.
+
+### Configuration at Authentik
